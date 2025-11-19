@@ -1,0 +1,4 @@
+# This file is loaded before the main application context to fetch external configuration.
+spring:
+  application:
+    name: tcgateway # This name must match the config file in the config-repo (e.g., tcgateway.yml)

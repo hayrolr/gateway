@@ -1,0 +1,9 @@
+# This file is loaded before the main application context to fetch external configuration for docker profile.
+spring:
+  cloud:
+    # Configuration for connecting to the Spring Cloud Config server
+    config:
+      discovery:
+        enabled: false
+      uri: http://tcconfig:8888
+      fail-fast: true # Fail startup if the config server is not available

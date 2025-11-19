@@ -1,0 +1,14 @@
+# This file is loaded before the main application context to fetch external configuration for dev profile.
+spring:
+  cloud:
+    # Configuration for connecting to the Spring Cloud Config server
+    config:
+      # Use discovery client to find the config server via Eureka
+      # This is more resilient than using a hardcoded URI.
+      discovery:
+        enabled: true
+        service-id: tcconfig # The name of the config server as registered in Eureka
+      fail-fast: true # Fail startup if the config server is not available
+  # Explicitly import configuration from the config server
+  config:
+    import: "configserver:"

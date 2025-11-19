@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: tcgateway
+  cloud:
+    gateway:
+      server:
+        webflux:
+          forwarded:
+            enabled: true
+          x-forwarded:
+            enabled: true
+            proto-enabled: true
+            host-enabled: true
+            port-enabled: true
+            for-enabled: true
